@@ -1,0 +1,33 @@
+services:
+  unimoni-ui:
+    build:
+      context: .
+      target: ui
+    env_file:
+      - .env
+    restart: always
+    depends_on:
+      - unimoni-backend
+    environment:
+      - BACKEND_URL=http://unimoni-backend:8000
+    ports:
+      - 8501
+
+
+  unimoni-backend:
+    build:
+      context: .
+      target: backend
+    env_file:
+      - .env
+    volumes:
+      - unimoni_data:/app/data
+    restart: always
+    ports:
+      - 8000
+
+
+
+volumes:
+  unimoni_data:
+

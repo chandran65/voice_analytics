@@ -1,0 +1,9 @@
+data
+creds
+notebooks
+audio
+**/__pycache__/**
+.venv
+.python-version
+README.md
+uv.lock

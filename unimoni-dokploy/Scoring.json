@@ -1,0 +1,38 @@
+{
+  "rating_point": {
+    "0": "Opening & Introduction",
+    "1": "Active Listening & Understanding",
+    "2": "Product Process Knowledge",
+    "3": "Tone & Attitude",
+    "4": "Problem Resolution",
+    "5": "Objection Handling ",
+    "6": "Professionalism & Etiquette",
+    "7": "Cross Selling",
+    "8": "Wrap-up & Next Steps",
+    "9": "Total Score"
+  },
+  "description": {
+    "0": "Proper greeting, clear identification of self and purpose",
+    "1": "Confirmation of customer's Name issue query, listening, no interruptions.",
+    "2": "Accuracy of information provided, clarity of explanation, ability to handle follow-up questions.",
+    "3": "Maintain a calm, positive, and empathetic tone from the first word",
+    "4": "Effectiveness of the solution offered, ability to resolve the issue in the first call (First Call Resolution - FCR).",
+    "5": "Focus on what can be done, not limitations",
+    "6": "Tone of voice, empathy, courtesy, adherence to call script compliance requirements.",
+    "7": "Specific name of the cross-sell product ",
+    "8": "Clear summary of the solution, confirmation of customer satisfaction, clear outline of next steps (if any).",
+    "9": null
+  },
+  "max_points": {
+    "0": 5,
+    "1": 10,
+    "2": 15,
+    "3": 10,
+    "4": 20,
+    "5": 10,
+    "6": 10,
+    "7": 10,
+    "8": 10,
+    "9": 100
+  }
+}
